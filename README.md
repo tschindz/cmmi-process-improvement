@@ -58,3 +58,4 @@ This case study highlights my work in **CMMI process improvement, audits, and do
 
 ---
 
+✨ *This case study demonstrates my ability to improve process maturity, standardize compliance practices, and strengthen audit outcomes across the enterprise.*  
